@@ -1,0 +1,14 @@
+## JetBrains IDEs
+/.idea/
+*.iml
+
+## Maven
+/**/target/
+/dependency-reduced-pom.xml
+
+## Gradle
+.gradle/
+build/
+
+## Misc.
+.DS_Store
